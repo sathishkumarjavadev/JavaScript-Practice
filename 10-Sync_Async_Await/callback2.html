@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+  <body>
+    <p id="demo"></p>
+
+    <script>
+      function myDisplayer(sum) {
+        document.getElementById("demo").innerHTML = sum;
+      }
+
+      function myCalculator(num1, num2) {
+        let sum = num1 * num2 + num1;
+        myDisplayer(sum);
+      }
+
+      myCalculator(5, 5);
+    </script>
+  </body>
+</html>
